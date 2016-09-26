@@ -8,7 +8,7 @@
 
 # Software Project #
 
-## C#
+## Csharp
 ## Entity Framework
 ## MS SQL
 ## MEAN
